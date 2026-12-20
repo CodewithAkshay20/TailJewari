@@ -1,0 +1,9 @@
+export const products=[
+    {id:1,name:"Jhumka", category:"Jhumka", price:99, image:"https://picsum.photos/seed/jhumka/400/400",description:"this is Jhumak and it is very beautiful."}, //{} YEBJECT
+     {id:2,name:"Ear Ring",category:"Ear Ring",price:200,image:"https://picsum.photos/seed/earring/400/400",description:"this is Ear Ring and it is very beautiful."},
+     {id:3,name:"Nose Pin",category:"Nose Pin",price:50,image:"https://picsum.photos/seed/nosepine/400/400",description:"this is Nose pin and it is very beautiful."},
+     {id:4,name:"Ring",category:"Ring",price:300,image:"https://www.google.com/search?q=ring+image+free&sca_esv=5b9136c97e0916b1&sxsrf=AKL5yDgNPNQtKu-xAyDub5vraS_M_qAIZg%3A1797786791673&ei=pwwoa6raKI6VhvcPy5zd6Qw&biw=1093&bih=513&uact=5&oq=ring+image+free&gs_lp=Egxnd3Mtd2l6LXNlcnAiD3JpbmcgaW1hZ2UgZnJlZTIGEAAYFhgeMgYQABgWGB4yBhAAGBYYHjIGEAAYFhgeMgYQABgWGB4yCBAAGBYYHhgKMgYQABgWGB4yBhAAGBYYHjIGEAAYFhgeMgYQABgWGB5Ixy1QrgJYxiRwAXgBkAEAmAGLA6ABkRWqAQcwLjYuMS40uAEDyAEA-AEBmAIMoAKiGMICChAAGEcY1gQYsAPCAg0QABiABBiKBRhDGLADwgIQEC4YgAQYigUYQxjHARjRA8ICChAAGIAEGIoFGEPCAhAQABiABBiKBRhDGLEDGIMBwgINEAAYgAQYigUYQxixA8ICBRAAGIAEwgILEAAYgAQYigUYkQKYAwCIBgGQBgySBwkwLjQuNC4yLjKgB_w-sgcJMC40LjMuMi4yuAeUFsIHCTItNi41LjctMcgH5AKACAE&sclient=gws-wiz-serp#sv=CAMSaRowKg5CeVZDQkhkNkM2NDQ5TTIOQnlWQ0JIZDZDNjQ0OU06DlpDQzcwalk1c25wYXNNIAQqLwobX3lBd29hOUgwRkxHU2h2Y1BtN09JLVFVXzY4Eg5CeVZDQkhkNkM2NDQ5TRgAMAFQBRgHILrzpbkCSggQAhgBIAIoAQ",description:"this is Ring and it is very beautiful."},
+      {id:5,name:"Necklace",category:"Necklace",price:400,image:"https://picsum.photos/seed/necklace/400/400",description:"this is Necklace and it is very beautiful."},
+      {id:6,name:"Mangalsutra",category:"Mangalsutra",price:500,image:"https://picsum.photos/seed/mangalsutra/400/400",description:"this is Mangalsutra and it is very beautiful."}
+
+    ]; //[] ARRAY/TOKARI/THAILA
