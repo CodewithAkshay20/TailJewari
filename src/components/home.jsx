@@ -12,29 +12,23 @@ function Home({Search,setSearch,Category,setCategory,MaxPrice,setMaxPrice})
         const MatchCategory=Category==="All" || item.category===Category;
         const MatchPrice=item.price<=MaxPrice;
         return MatchSearch && MatchCategory && MatchPrice;
-
-
-
-    });
+      });
 
     return(
-      
-        <div>
+       <div>
       <FilterBar 
         Search={Search} setSearch={setSearch}
         Category={Category} setCategory={setCategory}
         MaxPrice={MaxPrice}setMaxPrice={setMaxPrice}
         />
-
-      <div style={{display:"flex", gap:"50px",padding:"10px"}}>
+      <div style={{display:"grid", gridTemplateColumns:"repeat(auto-fill,minmax(160px,1fr))", gap:"15px",padding:"10px"}}>
         {
             FilterProduct.map((item)=>(<ProductCard key={item.id} id={item.id} name={item.name} price={item.price} image={item.image} />))
         }
       </div>
         {FilterProduct.length===0 && <p>koi product nahi mili</p>}
         </div>
-   
-
+  
     );
 
 }

@@ -7,7 +7,8 @@ const ProductCard=({id,name,price,image})=>{
         const{Wishlist,toggleWishlist}=useWishlist();
         const isLiked=Wishlist.find((item)=>item.id===id);
 
- return(<div className="bg-white-500" gap="10px" margin="5px">
+ return(<div style={{background:"white",borderRadius:"12px",padding:"10px",width:"100%",maxWidth:"100%",
+ boxSizing:"border-box",boxShadow:"0 2px 8px rgb(0,0,0,.1)"}}>
 
         <div className="bg-black-400">
         <img src={image}
