@@ -10,10 +10,10 @@ function NavBar({Search,setSearch})
   const HandleLogout=()=>{
     localStorage.removeItem("currentUsers");
     alert("Logout ho gaya hai!");
-    navigate("/login");
+    navigate("/login");shadow
   }
     return(
-          <nav className="flex flex-wrap justify-between items-center px-8 md:px-16 py-6 bg-white shadow-sm sticky top-0 z-50 font-bold">
+          <nav className="flex flex-wrap justify-between items-center px-8 md:px-16 py-6 bg-white -sm sticky top-0 z-50 font-bold gap-2">
             <h1 className="bg-blue-900 px-12 py-4 text-2xl font-bold tracking-widest">TailJewari</h1>
             <div className="hidden md:flex text-black-900 font-bold gap-24 px-6 py-6">
              <span><Link to="/home"><button>Home</button></Link></span>

@@ -15,7 +15,8 @@ function Home({Search,setSearch,Category,setCategory,MaxPrice,setMaxPrice})
       });
 
     return(
-       <div>
+       <div style={{display:"flex", flexWrap:"wrap",gap:"15px", padding:"10px"
+       }}>
       <FilterBar 
         Search={Search} setSearch={setSearch}
         Category={Category} setCategory={setCategory}
